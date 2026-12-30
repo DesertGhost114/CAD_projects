@@ -8,11 +8,19 @@ during assembly it is easier to screw them when they are lock in an hexagonal ho
 
 Engine block :
 
-to cut the interior, use another feature than the revolve cut.
+to cut the interior around the crankshaft, use another feature than the revolve cut.
 to much material are still present and it must be removed to reduce weight
 extruded cut would be more appropriate.
 
-instead of repeating the linear patterns after each feature, use only 2
+check the features and make sure that are in done in the same side
+then use symmetry if needed
 
+instead of repeating the linear patterns after each feature, use only 2
 one to repeat 6 times, and the second 7 times
 use each linear pattern with all the features that must be repeated all together in one go
+if needed, other patterns might be added
+
+oil path : add the path to all sides 
+check the paths for oil in the part and add more to ensure that oil go up to the cylinder head. 
+
+figure out the volume to remove in order to fit the intake manifold
